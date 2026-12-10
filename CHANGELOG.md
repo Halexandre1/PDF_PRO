@@ -5,6 +5,7 @@
 Reformulação completa da interface e da base do aplicativo.
 
 ### Novo
+- Identidade visual HAlexandre: logotipo próprio e paleta preta (claro e escuro).
 - Interface nova, com tela inicial de ferramentas, área de trabalho com barra lateral, avisos discretos ("toasts") e diálogos próprios no lugar de `alert`/`confirm`.
 - **Desfazer/refazer** (Ctrl+Z / Ctrl+Y), com até 30 passos.
 - Seleção com **Shift+clique**, selecionar todas, limpar seleção e navegação completa pelo teclado.

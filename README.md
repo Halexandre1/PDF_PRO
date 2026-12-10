@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/img/icon.svg" width="88" alt="Ícone do Editor de PDF PRO">
+<img src="assets/img/icon-512.png" width="96" alt="Logotipo HAlexandre">
 
 # Editor de PDF PRO
 
@@ -8,7 +8,7 @@
 
 [**Abrir o aplicativo**](https://halexandre1.github.io/PDF_PRO/) · [Recursos](#recursos) · [Privacidade](#privacidade) · [Atalhos](#atalhos-de-teclado) · [Novidades](CHANGELOG.md)
 
-![Versão](https://img.shields.io/badge/versão-4.0.0-4f46e5) ![Sem servidor](https://img.shields.io/badge/processamento-100%25%20local-10b981) ![PWA](https://img.shields.io/badge/PWA-funciona%20offline-0ea5e9)
+![Versão](https://img.shields.io/badge/versão-4.0.0-0a0a0a) ![Sem servidor](https://img.shields.io/badge/processamento-100%25%20local-10b981) ![PWA](https://img.shields.io/badge/PWA-funciona%20offline-0ea5e9)
 
 <img src="docs/tela-inicial.png" alt="Tela inicial do Editor de PDF PRO" width="860">
 
@@ -90,7 +90,7 @@ Também funciona abrindo o `index.html` com dois cliques. Nesse modo o navegador
 index.html               Página única do aplicativo (com o sprite de ícones embutido)
 assets/css/app.css       Estilos (tema claro/escuro, responsivo, sem frameworks)
 assets/js/app.js         Lógica: estado, histórico, operações, editor e atalhos
-assets/img/              Ícones do app e logotipo do autor
+assets/img/              Logotipo HAlexandre e ícones do app
 vendor/pdf-lib/          pdf-lib 1.17.1 (MIT)
 vendor/pdfjs/            PDF.js 6.2.108 (Apache 2.0), empacotado como script clássico
 manifest.webmanifest     Instalação como aplicativo (PWA)
