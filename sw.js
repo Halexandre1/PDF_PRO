@@ -1,7 +1,7 @@
 /* Service worker do Editor de PDF PRO.
    Guarda o aplicativo no navegador para funcionar sem internet.
    Os PDFs do usuário NUNCA passam por aqui: ele só armazena os arquivos do próprio app. */
-const VERSION = 'pdf-pro-v4.0.0';
+const VERSION = 'pdf-pro-v4.0.1';
 const CORE = [
     './',
     'index.html',

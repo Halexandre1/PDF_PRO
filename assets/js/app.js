@@ -9,7 +9,7 @@
 (() => {
     'use strict';
 
-    const APP_VERSION = '4.0.0';
+    const APP_VERSION = '4.0.1';
     const HISTORY_LIMIT = 30;                  // passos de desfazer
     const HISTORY_MAX_BYTES = 400 * 1024 * 1024; // teto de memória do histórico
     const A4 = [595.28, 841.89];

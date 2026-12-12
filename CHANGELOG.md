@@ -1,5 +1,8 @@
 # Novidades
 
+## 4.0.1 · 2026-12-12
+- Link para o LinkedIn do autor no rodapé.
+
 ## 4.0.0 · 2026-12-09
 
 Reformulação completa da interface e da base do aplicativo.
